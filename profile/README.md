@@ -1,5 +1,5 @@
 # Adaptive Integrity Seeking
-![Animacja logo](animacja.gif)
+![Animacja logo](animacja.png)
 
 # Artificial Intelligence Skills
 
